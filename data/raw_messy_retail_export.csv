@@ -1,0 +1,124 @@
+record_id,date,store_id,store_name,region,sku,product_name,category,units_sold,unit_price,unit_cost,ending_stock,reorder_point
+TX-1001,10/02/26,str-001,Santiago Centro,METRO,SKU-201,Cold-Pressed Orange Juice 1L,  perishables ,46,$4.20 ,2.1,40,80
+TX-1001,10/02/26,str-001,Santiago Centro,METRO,SKU-201,Cold-Pressed Orange Juice 1L,  perishables ,46,$4.20 ,2.1,40,80
+TX-1002,2026-10-03,STR-002,Maipu Plaza,Metro,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,80,9.8,5.1,79,55
+TX-1003,2026-10-04,STR-003,Providencia Hub,Metro,SKU-501,USB-C Fast Charger 30W,Electronics,44,19.9,9.5,74,25
+TX-1004,05-Oct-2026,STR-004,Valparaiso Port,,SKU-103,Artisan Sourdough Loaf,Beverage,40,"3,80",1.75,76,45
+TX-1005,2026-10-06,STR-005,Vina del Mar,Central,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,25,11.9,6.4,19,50
+TX-1006,2026-10-07,STR-006,Rancagua Mall,Central,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,24,8.6,4.3,195,65
+TX-1007,2026-10-08,STR-007,Antofagasta North,North,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,125,14.5,9.2,45,35
+TX-1008,2026-10-09,STR-008,La Serena Coast,North,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,89,5.5,2.6,144,90
+TX-1009,2026/10/10,STR-009,Iquique Express,north,SKU-401,Eco Laundry Detergent 3L,HOME CARE,58 units,$12.40,6.8,85,40
+TX-1010,2026-10-11,STR-010,Concepcion BioBio,South,SKU-101,Organic Hass Avocados (1kg),Perishables,89,4.9,2.85,53,60
+TX-1011,2026-10-12,STR-011,Temuco Central,South,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,104,4.2,2.1,53,80
+TX-1012,2026-10-13,STR-012,Puerto Montt Bay,South,SKU-401,Eco Laundry Detergent 3L,Home Care,42,12.4,6.8,52,40
+TX-1013,2026-10-14,STR-001,Santiago Centro,Metro,SKU-101,Organic Hass Avocados (1kg),Perishables,85,4.9,2.85,154,60
+TX-1014,2026-10-15,STR-002,Maipu Plaza,Metro,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,49,4.2,2.1,176,80
+TX-1015,2026-10-16,STR-003,Providencia Hub,Metro,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,38,9.8,5.1,134,55
+TX-1016,2026-10-17,STR-004,Valparaiso Port,Central,SKU-501,USB-C Fast Charger 30W,Electronics,67,19.9,9.5,42,25
+TX-1017,2026-10-18,STR-005,Vina del Mar,Central,SKU-103,Artisan Sourdough Loaf,Perishables,76,3.8,1.75,82,45
+TX-1018,2026-10-19,STR-006,Rancagua Mall,Central,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,77,11.9,6.4,128,50
+TX-1019,2026-10-20,STR-007,Antofagasta North,North,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,89,8.6,4.3,150,65
+TX-1020,2026-10-21,STR-008,La Serena Coast,North,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,59,14.5,9.2,69,35
+TX-1021,2026-10-22,STR-009,Iquique Express,North,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,86,5.5,2.6,231,90
+TX-1022,2026-10-23,STR-010,Concepcion BioBio,N/A,SKU-401,Eco Laundry Detergent 3L,Electr.,36,USD 12.40,6.8,74,40
+TX-1022,2026-10-23,STR-010,Concepcion BioBio,N/A,SKU-401,Eco Laundry Detergent 3L,Electr.,36,USD 12.40,6.8,74,40
+TX-1023,2026-10-24,STR-011,Temuco Central,South,SKU-101,Organic Hass Avocados (1kg),Perishables,80,4.9,2.85,73,60
+TX-1024,2026-10-25,STR-012,Puerto Montt Bay,South,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,87,5.5,2.6,225,90
+TX-1025,2026-10-26,STR-001,Santiago Centro,Metro,SKU-401,Eco Laundry Detergent 3L,Home Care,74,12.4,6.8,117,40
+TX-1026,2026-10-27,STR-002,Maipu Plaza,Metro,SKU-101,Organic Hass Avocados (1kg),Perishables,32,4.9,2.85,62,60
+TX-1027,2026-10-28,STR-003,Providencia Hub,Metro,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,98,4.2,2.1,136,80
+TX-1028,2026-10-29,STR-004,Valparaiso Port,Central,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,72,9.8,5.1,160,55
+TX-1029,2026-10-30,STR-005,Vina del Mar,Central,SKU-501,USB-C Fast Charger 30W,Electronics,98,19.9,9.5,33,25
+TX-1030,2026-10-31,STR-006,Rancagua Mall,Central,SKU-103,Artisan Sourdough Loaf,Perishables,119,3.8,1.75,130,45
+TX-1031,Nov 1 2026,STR-007,Antofagasta North,North,SKU-301,Extra Virgin Olive Oil 750ml ,Pantry,54,11.9,6.4,58,50
+TX-1032,2026-11-02,STR-008,La Serena Coast,North,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,85,8.6,4.3,158,65
+TX-1033,2026-11-03,STR-009,Iquique Express,North,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,120,14.5,9.2,64,35
+TX-1034,2026-11-04,STR-010,Concepcion BioBio,South,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,144,5.5,2.6,11,90
+TX-1035,2026-11-05,STR-011,Temuco Central,South,SKU-401,Eco Laundry Detergent 3L,Home Care,46,12.4,6.8,15,40
+TX-1036,2026-11-06,STR-012,Puerto Montt Bay,South,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,126,14.5,9.2,80,35
+TX-1037,2026-11-07,STR-001,Santiago Centro,Metro,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,115,5.5,2.6,203,90
+TX-1038,2026-11-08,STR-002,Maipu Plaza,Metro,SKU-401,Eco Laundry Detergent 3L,Home Care,82,12.4,6.8,119,40
+TX-1039,2026-11-09,STR-003,Providencia Hub,Metro,SKU-101,Organic Hass Avocados (1kg),Perishables,20,4.9,2.85,110,60
+TX-1040,2026-11-10,STR-004,Valparaiso Port,Central,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,86,4.2,2.1,171,80
+TX-1041,2026-11-11,STR-005,Vina del Mar,Central,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,46,9.8,5.1,61,55
+TX-1042,2026-11-12,STR-006,Rancagua Mall,Central,SKU-501,USB-C Fast Charger 30W,Electronics,134,19.9,9.5,13,25
+TX-1043,2026-11-13,STR-007,Antofagasta North,North,SKU-103,Artisan Sourdough Loaf,Perishables,63,3.8,1.75,85,45
+TX-1044,2026-11-14,STR-008,La Serena Coast,North,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,94,11.9,6.4,144,50
+TX-1045,2026-11-15,STR-009,Iquique Express,North,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,68,8.6,4.3,53,65
+TX-1045,2026-11-15,STR-009,Iquique Express,North,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,68,8.6,4.3,53,65
+TX-1046,2026-11-16,STR-010,Concepcion BioBio,South,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,59,14.5,9.2,105,35
+TX-1047,2026-11-17,STR-011,Temuco Central,South,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,18,5.5,2.6,206,90
+TX-1048,2026-11-18,STR-012,Puerto Montt Bay,South,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,22,8.6,4.3,28,65
+TX-1049,2026-11-19,STR-001,Santiago Centro,Metro,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,96,14.5,9.2,39,35
+TX-1050,2026-11-20,STR-002,Maipu Plaza,Metro,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,38,5.5,2.6,67,90
+TX-1051,2026-11-21,STR-003,Providencia Hub,Metro,SKU-401,Eco Laundry Detergent 3L,Home Care,35,12.4,6.8,98,40
+TX-1052,2026-11-22,STR-004,Valparaiso Port,Central,SKU-101,Organic Hass Avocados (1kg),Perishables,50,4.9,2.85,35,60
+TX-1053,2026-11-23,STR-005,Vina del Mar,Central,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,60,4.2,2.1,108,80
+TX-1054,2026-11-24,STR-006,Rancagua Mall,Central,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,72,9.8,5.1,113,55
+TX-1055,2026-11-25,STR-007,Antofagasta North,North,SKU-501,USB-C Fast Charger 30W,Electronics,97,19.9,9.5,63,25
+TX-1056,2026-11-26,STR-008,La Serena Coast,North,SKU-103,Artisan Sourdough Loaf,Perishables,130,3.8,1.75,129,45
+TX-1057,2026-11-27,STR-009,Iquique Express,North,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,48,11.9,6.4,53,50
+TX-1058,2026-10-01,STR-010,Concepcion BioBio,South,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,104,8.6,4.3,40,65
+TX-1059,2026-10-02,STR-011,Temuco Central,South,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,76,14.5,9.2,56,35
+TX-1060,2026-10-03,STR-012,Puerto Montt Bay,South,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,36,11.9,6.4,87,50
+TX-1061,2026-10-04,STR-001,Santiago Centro,Metro,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,76,8.6,4.3,7,65
+TX-1062,2026-10-05,STR-002,Maipu Plaza,Metro,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,102,14.5,9.2,12,35
+TX-1063,2026-10-06,STR-003,Providencia Hub,Metro,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,89,5.5,2.6,171,90
+TX-1064,2026-10-07,STR-004,Valparaiso Port,Central,SKU-401,Eco Laundry Detergent 3L,Home Care,51,12.4,6.8,120,40
+TX-1065,2026-10-08,STR-005,Vina del Mar,Central,SKU-101,Organic Hass Avocados (1kg),Perishables,139,4.9,2.85,76,60
+TX-1066,2026-10-09,STR-006,Rancagua Mall,Central,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,122,4.2,2.1,87,80
+TX-1067,2026-10-10,STR-007,Antofagasta North,North,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,128,9.8,5.1,69,55
+TX-1068,2026-10-11,STR-008,La Serena Coast,North,SKU-501,USB-C Fast Charger 30W,Electronics,137,19.9,9.5,43,25
+TX-1069,2026-10-12,STR-009,Iquique Express,North,SKU-103,Artisan Sourdough Loaf,Perishables,43,3.8,1.75,26,45
+TX-1070,2026-10-13,STR-010,Concepcion BioBio,South,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,45,11.9,6.4,57,50
+TX-1071,2026-10-14,STR-011,Temuco Central,South,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,132,8.6,4.3,16,65
+TX-1072,2026-10-15,STR-012,Puerto Montt Bay,South,SKU-103,Artisan Sourdough Loaf,Perishables,89,3.8,1.75,81,45
+TX-1073,2026-10-16,STR-001,Santiago Centro,Metro,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,131,11.9,6.4,150,50
+TX-1074,2026-10-17,STR-002,Maipu Plaza,Metro,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,43,8.6,4.3,39,65
+TX-1075,2026-10-18,STR-003,Providencia Hub,Metro,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,21,14.5,9.2,104,35
+TX-1076,2026-10-19,STR-004,Valparaiso Port,Central,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,78,5.5,2.6,122,90
+TX-1077,2026-10-20,STR-005,Vina del Mar,Central,SKU-401,Eco Laundry Detergent 3L,Home Care,141,12.4,6.8,53,40
+TX-1078,2026-10-21,STR-006,Rancagua Mall,Central,SKU-101,Organic Hass Avocados (1kg),Perishables,33,4.9,2.85,61,60
+TX-1079,2026-10-22,STR-007,Antofagasta North,North,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,117,4.2,2.1,110,80
+TX-1080,2026-10-23,STR-008,La Serena Coast,North,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,91,9.8,5.1,159,55
+TX-1081,2026-10-24,STR-009,Iquique Express,North,SKU-501,USB-C Fast Charger 30W,Electronics,142,19.9,9.5,14,25
+TX-1082,2026-10-25,STR-010,Concepcion BioBio,South,SKU-103,Artisan Sourdough Loaf,Perishables,73,3.8,1.75,79,45
+TX-1083,2026-10-26,STR-011,Temuco Central,South,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,98,11.9,6.4,42,50
+TX-1084,2026-10-27,STR-012,Puerto Montt Bay,South,SKU-501,USB-C Fast Charger 30W,Electronics,140,19.9,9.5,73,25
+TX-1085,2026-10-28,STR-001,Santiago Centro,Metro,SKU-103,Artisan Sourdough Loaf,Perishables,58,3.8,1.75,37,45
+TX-1086,2026-10-29,STR-002,Maipu Plaza,Metro,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,38,11.9,6.4,88,50
+TX-1087,2026-10-30,STR-003,Providencia Hub,Metro,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,35,8.6,4.3,134,65
+TX-1088,2026-10-31,STR-004,Valparaiso Port,Central,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,121,14.5,9.2,33,35
+TX-1089,2026-11-01,STR-005,Vina del Mar,Central,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,81,5.5,2.6,149,90
+TX-1090,2026-11-02,STR-006,Rancagua Mall,Central,SKU-401,Eco Laundry Detergent 3L,Home Care,38,12.4,6.8,101,40
+TX-1091,2026-11-03,STR-007,Antofagasta North,North,SKU-101,Organic Hass Avocados (1kg),Perishables,98,4.9,2.85,122,60
+TX-1092,2026-11-04,STR-008,La Serena Coast,North,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,98,4.2,2.1,106,80
+TX-1093,2026-11-05,STR-009,Iquique Express,North,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,51,9.8,5.1,126,55
+TX-1094,2026-11-06,STR-010,Concepcion BioBio,South,SKU-501,USB-C Fast Charger 30W,Electronics,135,19.9,9.5,27,25
+TX-1095,2026-11-07,STR-011,Temuco Central,South,SKU-103,Artisan Sourdough Loaf,Perishables,20,3.8,1.75,84,45
+TX-1096,2026-11-08,STR-012,Puerto Montt Bay,South,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,36,9.8,5.1,152,55
+TX-1097,2026-11-09,STR-001,Santiago Centro,Metro,SKU-501,USB-C Fast Charger 30W,Electronics,85,19.9,9.5,16,25
+TX-1098,2026-11-10,STR-002,Maipu Plaza,Metro,SKU-103,Artisan Sourdough Loaf,Perishables,35,3.8,1.75,119,45
+TX-1099,2026-11-11,STR-003,Providencia Hub,Metro,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,90,11.9,6.4,39,50
+TX-1100,2026-11-12,STR-004,Valparaiso Port,Central,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,95,8.6,4.3,187,65
+TX-1101,2026-11-13,STR-005,Vina del Mar,Central,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,20,14.5,9.2,91,35
+TX-1102,2026-11-14,STR-006,Rancagua Mall,Central,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,94,5.5,2.6,157,90
+TX-1103,2026-11-15,STR-007,Antofagasta North,North,SKU-401,Eco Laundry Detergent 3L,Home Care,52,12.4,6.8,44,40
+TX-1104,2026-11-16,STR-008,La Serena Coast,North,SKU-101,Organic Hass Avocados (1kg),Perishables,57,4.9,2.85,80,60
+TX-1105,2026-11-17,STR-009,Iquique Express,North,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,71,4.2,2.1,154,80
+TX-1106,2026-11-18,STR-010,Concepcion BioBio,South,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,85,9.8,5.1,120,55
+TX-1107,2026-11-19,STR-011,Temuco Central,South,SKU-501,USB-C Fast Charger 30W,Electronics,31,19.9,9.5,18,25
+TX-1108,2026-11-20,STR-012,Puerto Montt Bay,South,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,88,4.2,2.1,47,80
+TX-1109,2026-11-21,STR-001,Santiago Centro,Metro,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,51,9.8,5.1,121,55
+TX-1110,2026-11-22,STR-002,Maipu Plaza,Metro,SKU-501,USB-C Fast Charger 30W,Electronics,59,19.9,9.5,75,25
+TX-1111,2026-11-23,STR-003,Providencia Hub,Metro,SKU-103,Artisan Sourdough Loaf,Perishables,127,3.8,1.75,86,45
+TX-1112,2026-11-24,STR-004,Valparaiso Port,Central,SKU-301,Extra Virgin Olive Oil 750ml,Pantry,37,11.9,6.4,99,50
+TX-1113,2026-11-25,STR-005,Vina del Mar,Central,SKU-402,Bamboo Paper Towels 8-Roll,Home Care,27,8.6,4.3,178,65
+TX-1114,2026-11-26,STR-006,Rancagua Mall,Central,SKU-102,Fresh Atlantic Salmon Fillet,Perishables,55,14.5,9.2,58,35
+TX-1115,2026-11-27,STR-007,Antofagasta North,North,SKU-202,Sparkling Mineral Water 6-Pk,Beverages,96,5.5,2.6,263,90
+TX-1116,2026-10-01,STR-008,La Serena Coast,North,SKU-401,Eco Laundry Detergent 3L,Home Care,28,12.4,6.8,77,40
+TX-1117,2026-10-02,STR-009,Iquique Express,North,SKU-101,Organic Hass Avocados (1kg),Perishables,81,4.9,2.85,141,60
+TX-1118,2026-10-03,STR-010,Concepcion BioBio,South,SKU-201,Cold-Pressed Orange Juice 1L,Beverages,122,4.2,2.1,223,80
+TX-1119,2026-10-04,STR-011,Temuco Central,South,SKU-302,Whole Grain Arabica Coffee 500g,Pantry,57,9.8,5.1,118,55
+TX-1120,2026-10-05,STR-012,Puerto Montt Bay,South,SKU-101,Organic Hass Avocados (1kg),Perishables,59,4.9,2.85,118,60
